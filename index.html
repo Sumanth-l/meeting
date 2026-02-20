@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Allocated Meetings</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Allocated Meetings</h1>
+    <div class="container">
+        <div class="form-box">
+         <h2>Allocate a Meeting</h2>
+         <input type="text" id="name" placeholder="enter person name">
+         <input type="text" id="meeting" placeholder="enter meeting name">
+         <input type="date" id="date">
+         <input type="time" id="time">
+         <button onclick="allocateMeeting()">Allocate</button>
+        </div>
+
+        <div class="list-box">
+            <h2>Allocated Meetings List</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Meeting</th>
+                        <th>Date</th>
+                        <th>Time</th>
+                    </tr>
+                </thead>
+                <tbody id="meetingsList"></tbody>
+            </table>
+        </div>
+         
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
